@@ -25,12 +25,6 @@ xattr -dr com.apple.quarantine "$HOME/Library/Application Support/Glyphs 4/Plugi
 
 Instrucciones completas en [docs/ThemeGlyphs-Instrucciones.pdf](docs/ThemeGlyphs-Instrucciones.pdf).
 
-## Preferencias (Terminal, con Glyphs cerrado)
-```bash
-defaults write com.GeorgSeifert.Glyphs4 com.danielhosoya.ThemeGlyphs.mode -string dark   # auto | dark | light
-defaults write com.GeorgSeifert.Glyphs4 com.danielhosoya.ThemeGlyphs.debug -bool true    # log en ~/Library/Logs/ThemeGlyphs.log
-```
-
 ## Límites
 El plugin cambia la apariencia de la ventana y toca vistas internas de AppKit (barra de tabs y toolbar), sin API pública para ello. Una actualización de macOS o de Glyphs puede romperlo; si pasa, apágalo desde el menú. No modifica el lienzo del glifo, los paneles laterales ni tus archivos de fuente.
 
